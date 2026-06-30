@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large ML Artifacts & Weights (2GB)
+models/2B_transformer_model/*.safetensors
+models/2C_transformer_model/*.safetensors
+models/2D_transformer_model/*.safetensors
+
+# Evaluation Metrics & Results (14GB)
+results/

@@ -1,0 +1,51 @@
+Source Code
+├── data/                       # All CSV datasets
+│   ├── raw/
+│   │   └── raw_authentication_reviews_2026.csv
+│   ├── interim/                
+│   │   ├── cleaned_annotated_dataset.csv
+│   │   └── pre_labeled_reviews.csv
+│   └── processed/              
+│       └── pre_processed_dataset.csv 
+│
+├── models/                     
+│   ├── 2B_transformer_model/
+│   ├── 2C_transformer_model/		
+│   ├── 2D_transformer_model/		
+│   └── transformer_data/
+│
+├── scripts/                    # Python scripts categorized by pipeline stage
+│   ├── 01_data_prep/
+│   │   ├── scraper.py
+│   │   ├── pre-process.py
+│   │   └── vader_labeler.py
+│   ├── 02_baselines/
+│   │   ├── baseline_data
+│   │   ├── 1A_TFIDF.py
+│   │   ├── 1B_NaiveBayes.py
+│   │   └── 1C_ComplementNB.py
+│   ├── 03_transformers/
+│   │   ├── 2A_subword_tokenization.py
+│   │   ├── 2B_distilbert.py
+│   │   ├── 2C_distilbert.py
+│   │   └── 2D_distilbert.py
+│   ├── 04_extraction/
+│   │   └── 3_aspect_extraction_ner.py
+│   └── utils/
+│       └── sanity_check.py
+│
+├── app/                        # Deployment / Frontend / Backend
+│   ├── app_frontend.py
+│   ├── app_backend.py
+│   ├── static/                 
+│   └── assets/
+│       └── AuthentiSenti.png
+│
+├── results/                    # Generated evaluations and metrics
+│   ├── results/
+│   └── results_optimized/
+│
+├── venv/                       # Virtual environment 
+├── Project Structure.txt       # 
+├── requirements.txt            # List of dependencies
+└── README.md                   # Project documentation

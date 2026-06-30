@@ -1,0 +1,13 @@
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"otp"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"tac"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"pin"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"password"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"passcode"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"face"},{"LOWER":"id"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"fingerprint"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"biometric"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"login"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"log"},{"LOWER":"in"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"secure2u"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"update"}]}
+{"label":"AUTH_ASPECT","pattern":[{"LOWER":"sms"}]}
