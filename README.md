@@ -81,11 +81,50 @@ TNL6323_BANKING_SA/
 - **Python 3.10** or later
 - **NVIDIA CUDA-enabled GPU** (recommended for faster model training)
 
+## Downloading Model Weights
+
+Due to GitHub's file size limits, the fine-tuned DistilBERT model weights are hosted on Hugging Face instead of this repository.
+
+### 1. Download the model weights
+
+Visit the following Hugging Face repository:
+
+> https://huggingface.co/Haakim22/TNL6323_BANKING_SA_Models
+
+### 2. Extract the downloaded files
+
+After downloading, extract the archive if necessary.
+
+### 3. Place the model folders
+
+Copy the following folders into the project's `models/` directory:
+
+```text
+models/
+├── 2B_transformer_model/
+├── 2C_transformer_model/
+└── 2D_transformer_model/
+```
+
+The project structure should look similar to:
+
+```text
+TNL6323_Banking_SA/
+├── app.py
+├── models/
+│   ├── 2B_transformer_model/
+│   ├── 2C_transformer_model/
+│   └── 2D_transformer_model/
+├── requirements.txt
+└── README.md
+```
+
+Once the model folders are in place, you can run the application normally.
 ## Installation
 
 - Clone the repository:
   ```bash
-  git clone <URL>
+  git clone [https://github.com/Haakim22/TNL6323_BANKING_SA.git](https://github.com/Haakim22/TNL6323_BANKING_SA.git)
   ```
 
 - Create a virtual environment:
